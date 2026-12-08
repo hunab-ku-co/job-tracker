@@ -1,0 +1,50 @@
+{
+  "learningObjectives": [
+    {
+      "topic": "Kubernetes",
+      "priority": "major",
+      "drivenBy": [
+        "ICEYE Senior Platform Engineer"
+      ],
+      "subtopics": [
+        {
+          "name": "Cluster operations (upgrades, etcd, node management)",
+          "status": "todo"
+        },
+        {
+          "name": "Kubernetes networking (CNI, Services, Ingress, NetworkPolicy)",
+          "status": "todo"
+        },
+        {
+          "name": "Autoscaling (HPA, VPA, Cluster Autoscaler, Karpenter)",
+          "status": "todo"
+        },
+        {
+          "name": "Service mesh (Istio)",
+          "status": "todo"
+        },
+        {
+          "name": "GitOps controllers (FluxCD, Argo CD)",
+          "status": "todo"
+        },
+        {
+          "name": "Helm charts",
+          "status": "todo"
+        },
+        {
+          "name": "Multi-tenancy, RBAC and tenant isolation",
+          "status": "todo"
+        },
+        {
+          "name": "Observability (metrics, logs, traces, SLOs, alerting)",
+          "status": "todo"
+        },
+        {
+          "name": "Argo Workflows and batch / GPU workloads",
+          "status": "todo"
+        }
+      ]
+    }
+  ],
+  "examObjectives": []
+}

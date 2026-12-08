@@ -1,0 +1,177 @@
+[
+  {
+    "id": "iceye-senior-cloud-network-engineer-2026-12-07",
+    "company": "ICEYE",
+    "role": "Senior Cloud Network Engineer",
+    "appliedDate": "2026-12-07",
+    "status": "Applied",
+    "source": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4461702674/",
+    "location": "Espoo, Finland or Berlin, Germany",
+    "workplace": "Hybrid (3 days/week in office)",
+    "employmentType": "Permanent",
+    "department": "Product Networking",
+    "reportsTo": "Engineering Manager",
+    "notes": "Security screening incl. SUPO where required. Core: AWS VPC/Transit Gateway/Direct Connect/VPN, BGP, Terraform + CI/CD, secure design (firewalling, segmentation, zero trust). Nice: Python/Go, Linux networking.",
+    "process": [
+      "TA Partner Screen Call",
+      "Hiring Manager Interview",
+      "Technical Interview",
+      "Values & Fit Interview",
+      "SVP of Engineering Interview"
+    ],
+    "currentStage": null,
+    "contacts": [],
+    "hasAd": true
+  },
+  {
+    "id": "iceye-senior-platform-engineer-infrastructure-platform",
+    "company": "ICEYE",
+    "role": "Senior Platform Engineer, Infrastructure Platform",
+    "appliedDate": null,
+    "status": "Interviewing",
+    "source": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4494114741/",
+    "location": "Espoo, Finland (relocation to Finland required)",
+    "workplace": "Hybrid",
+    "employmentType": "Permanent",
+    "department": "Product Engineering, Solutions",
+    "reportsTo": "Analytics Infrastructure Team Lead",
+    "process": [
+      "TA Interview",
+      "Hiring Manager Interview",
+      "Panel Interview",
+      "Department Lead Interview",
+      "Final Interview with SVP of Solutions"
+    ],
+    "currentStage": "TA Interview",
+    "events": [
+      {
+        "date": "2026-12-07",
+        "type": "interview",
+        "stage": "TA Interview",
+        "outcome": "Pending",
+        "note": "First HR interview. HR said she would try to let me know in December whether I continue to the next round."
+      }
+    ],
+    "nextStep": "Await TA interview result (promised during December)",
+    "notes": "Security screening incl. SUPO where required. Core: AWS, production Kubernetes (cluster ops, networking, autoscaling, service mesh), Terraform + GitOps (FluxCD/Argo CD), tenant isolation, observability/SLOs.",
+    "contacts": [
+      {
+        "role": "HR / Talent Acquisition",
+        "email": "hina.atta@iceye.com",
+        "company": "ICEYE"
+      }
+    ],
+    "hasAd": true
+  },
+  {
+    "id": "hiab-platform-site-reliability-engineer",
+    "company": "Hiab",
+    "role": "Platform & Site Reliability Engineer",
+    "appliedDate": null,
+    "status": "Applied",
+    "source": null,
+    "url": null,
+    "location": "Finland, remote (travel to Helsinki and Tampere as needed)",
+    "workplace": "Remote",
+    "department": "SRE team, Information Management Infrastructure",
+    "notes": "Recruitment coordinated by Hiab Business Services, Bulgaria; rolling review. Core: AWS (GCP plus), hundreds of accounts, cloud governance, CDK/Terraform, CI/CD, SRE, containers (k8s plus), AI-assisted development.",
+    "contacts": [],
+    "hasAd": true
+  },
+  {
+    "id": "iceye-senior-devops-engineer-core-platform",
+    "company": "ICEYE",
+    "role": "Senior DevOps Engineer, Core Platform Engineering",
+    "appliedDate": null,
+    "status": "Applied",
+    "source": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4404995558/",
+    "location": "Espoo, Finland / Berlin, Germany",
+    "workplace": "Hybrid / Office",
+    "employmentType": "Permanent",
+    "department": "Platform & Release Engineering - Engineering",
+    "reportsTo": "Infrastructure Engineering Lead",
+    "process": [
+      "Recruiter interview",
+      "Hiring manager interview",
+      "Task Assignment",
+      "Technical interview",
+      "Final interview"
+    ],
+    "currentStage": null,
+    "contacts": [],
+    "hasAd": true
+  },
+  {
+    "id": "op-pohjola-azure-ai-infrastructure-senior-specialist",
+    "company": "OP Pohjola",
+    "role": "Azure AI Infrastructure Senior Specialist, Technology Platforms",
+    "appliedDate": null,
+    "status": "Unconfirmed",
+    "applicationDeadline": "2027-01-03",
+    "source": "LinkedIn",
+    "url": "https://www.linkedin.com/jobs/view/4499275639/",
+    "location": "Helsinki or Oulu, Finland",
+    "workplace": "Hybrid",
+    "department": "Engineering Capabilities Tribe",
+    "applicationRequires": [
+      "CV",
+      "Cover letter"
+    ],
+    "notes": "Background checks: credit history, corporate connections, drug test, SUPO security clearance. Azure: security/compliance, IAM, BC, logging/monitoring, cost, networking, DevOps/AIOps, Azure AI a plus. Finnish an advantage.",
+    "contacts": [
+      {
+        "role": "Competence Lead",
+        "callWindows": [
+          "2026-12-15 15:00-16:00",
+          "2026-12-29 13:00-14:00"
+        ],
+        "company": "OP Pohjola"
+      }
+    ],
+    "hasAd": true
+  },
+  {
+    "id": "vr-architect-cloud-services",
+    "company": "VR",
+    "role": "Architect, Cloud services",
+    "appliedDate": null,
+    "status": "Preparing (not sent)",
+    "applicationDeadline": "2026-12-23",
+    "source": null,
+    "url": null,
+    "location": "Helsinki",
+    "workplace": "Hybrid",
+    "highlightContact": true,
+    "notes": "AWS primary (landing zones), sizable Azure. Cloud/hybrid networking, Terraform modules, security posture & vuln mgmt, Cloud Ops leadership, FinOps, AI in ops. Requires fluent Finnish and English. Possible security clearance.",
+    "contacts": [
+      {
+        "role": "Head of Infrastructure",
+        "callWindows": [
+          "2026-12-14 09:00-12:00"
+        ],
+        "other": "Can also be messaged via LinkedIn",
+        "company": "VR"
+      }
+    ],
+    "hasAd": true
+  },
+  {
+    "company": "Supercell",
+    "role": "Senior Infrastructure Engineer, IT",
+    "appliedDate": null,
+    "reportedDate": "2026-12-08",
+    "deadline": null,
+    "status": "Applied",
+    "url": null,
+    "location": "Helsinki office, hybrid, full-time (relocation support offered)",
+    "team": "IT Infrastructure (network, identity, hosting, monitoring)",
+    "process": [],
+    "notes": "Applied; told on 2026-12-08, exact applied date not given. Ad pasted without URL. Focus: own AWS account structure/guardrails and Terraform IaC practice; migration off VMware, decommissioning Active Directory, PKI rework; AI agents as identities. 8+ yrs infra, deep AWS+Terraform, strong Linux, Python/Ansible/Bash, observability, networking basics. Nice to have: Grafana/Datadog, Okta/AD/Entra, on-prem-to-cloud migration, China ops. Business-hours escalation rotation, no 24/7 on-call.",
+    "id": "supercell-senior-infrastructure-engineer-it",
+    "contacts": [],
+    "hasAd": true
+  }
+]
